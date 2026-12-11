@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Removed
+
+- Keycloak theme (`keycloakSetup/`, image `incorencsa/keycloak-theme`): `incore-theme` now ships in the [Keycloak signup-approval plugin](https://github.com/IN-CORE/keycloak-approval-plugin) JAR, which incore-helm 1.40.0 mounts into Keycloak
+
 ### Changed
 
 - Upgrade Node.js to 24; minimum supported version is now Node 22 [#258](https://github.com/IN-CORE/incore-ui/issues/258)
