@@ -42,4 +42,3 @@ dist
 # Mac files
 .DS_Store
 
-keycloakSetup/docker-compose.yaml
